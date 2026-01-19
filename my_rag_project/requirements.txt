@@ -1,0 +1,6 @@
+haystack-ai
+sentence-transformers
+numpy
+flask
+python-dotenv
+pypdf
